@@ -1,0 +1,1 @@
+import type { MetadataRoute } from "next";import { categories } from "@/data/catalog";export default function sitemap():MetadataRoute.Sitemap{const base="https://stitchbloomusa.com";return ["","/shop","/about","/contact",...categories.map(c=>`/category/${c.slug}`)].map(path=>({url:`${base}${path}`,lastModified:new Date()}))}
